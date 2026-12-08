@@ -1,6 +1,6 @@
 # CodeForge 
 
-CodeForge is a web-based coding platform I developed to make programming practice more convenient. It provides a place to explore coding problems, write solutions in an online editor, run code, and check the results without switching between different tools.
+CodeForge is a web based coding platform I developed to make programming practice more convenient. It provides a place to explore coding problems, write solutions in an online editor, run code, and check the results without switching between different tools.
 
 I built this project to strengthen my practical development skills and explore how a frontend, backend, and online code execution service work together in a single application.
 
